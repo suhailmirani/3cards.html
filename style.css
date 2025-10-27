@@ -1,0 +1,99 @@
+body {
+    background-color: blueviolet;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+
+h1 {
+    font-size: 30px;
+    color: rgb(247, 247, 6);
+    margin-top: 50px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;         
+    margin-top: 50px;
+    flex-wrap: wrap;    
+}
+
+
+.card {
+    background: blueviolet;
+    width: 250px;
+    height: 300px;
+    padding: 30px;
+    text-align: center;
+    color: aliceblue;
+    border-radius: 25px;
+    border: 1px solid rgb(177, 157, 160);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+
+.pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 100px;
+    margin-bottom: 15px;
+    border: 3px solid yellow;
+
+
+    animation-name: bounce;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+}
+
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(20px); }
+}
+
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px; 
+    font-size: 16px;
+    background: rgb(240, 118, 139);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+    animation-name: pulse;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+
+.btn:hover {
+    background: yellow;
+    transform: scale(1.1);
+}
+
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(116, 235, 213, 0.7); }
+    100% { box-shadow: 0 0 0 20px rgba(116, 235, 213, 0); }
+}
+
+
+.card p {
+    color: pink;
+}
